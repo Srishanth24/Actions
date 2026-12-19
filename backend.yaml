@@ -1,0 +1,10 @@
+name: Backend CI
+
+project: ecommerce-api 
+
+technologies:
+  - node.js
+  - postgre
+  - express
+
+environment: development
